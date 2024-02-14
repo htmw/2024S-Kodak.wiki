@@ -43,6 +43,11 @@ The project is divided into three components: ML (Machine Learning), Application
 <img src="https://github.com/htmw/2024S-Kodak/blob/main/documents/White%20Modern%20Minimalist%20Infographic%20Collection%20Presentation.png">
 </td>
 
+# CS691 Deliverables (Spring-2024)
+ ##  Presentations (Sprint Review)
 
-
+Sprint 1. <a href="">Watch Deliverable 1 Presentation Video</a>
+<br>1a. <a href="">Download Presentation 1 Video</a>
+<br>1b. <a href="">View Deliverable 1 Presentation Slides as PDF</a></br>
+<br>1c. <a href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
