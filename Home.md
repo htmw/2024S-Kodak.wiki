@@ -34,7 +34,7 @@ The project aims to create a job recommendation system that provides the user wi
 ***
 
 # Project Design 
-The project is divided into three components: ML (Machine Learning), Application Development, and Cloud. Keyword extraction from the resume will be done using NLTK (Natural Language ToolKit) and pre-trained NLP models. These extracted keywords will be stored and maintained in a cloud DB. The application development team will work on seamless integration of frontend, backend and ML components. The final product will take resumes as input and recommend the most suitable jobs according to the skillset of the user. The technology used in the project is React, Python, GraphQL, NLTK, Spacy, AWS EC2, and S3. The project will follow the Agile methodology for planning and SDLC.
+The project is divided into three components: ML (Machine Learning), Application Development, and Cloud. Keyword extraction from the resume will be done using NLTK (Natural Language ToolKit) and pre-trained NLP models. These extracted keywords will be stored and maintained in a cloud DB. The application development team will work on seamless integration of frontend, backend and ML components. The final product will take resumes as input and recommend the most suitable jobs according to the user's skillset. The technology used in the project is React, Python, GraphQL, NLTK, Spacy, AWS EC2, and S3. The project will follow the Agile methodology for planning and SDLC.
 
 ***
 # Languages and Tools
