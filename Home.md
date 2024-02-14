@@ -9,24 +9,24 @@ The project aims to create a job recommendation system that provides the user wi
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Seungah_C.jpg" height="300" width="225"><br> <br>(<a href="mailto:sc02316n@pace.edu">sc02316n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Seungah_C.jpg" height="300" width="225"><br>Seungah Choi<br>(<a href="mailto:sc02316n@pace.edu">sc02316n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Vamsi_U.jpg" height="300" width="225"><br> <br>(<a href="mailto:vu49059n@pace.edu">vu49059n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Vamsi_U.jpg" height="300" width="225"><br>Yadu VamsiKrishna<br>(<a href="mailto:vu49059n@pace.edu">vu49059n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Hrushikesh_J.jpg" height="300" width="225"><br> <br>(<a href="mailto:hj85754n@pace.edu">hj85754n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Hrushikesh_J.jpg" height="300" width="225"><br>Hrushikesh Joshi<br>(<a href="mailto:hj85754n@pace.edu">hj85754n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Ashish_S.jpg" height="300" width="225"><br> <br>(<a href="mailto:as43084n@pace.edu">as43084n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Ashish_S.jpg" height="300" width="225"><br>Ashish Sudam<br>(<a href="mailto:as43084n@pace.edu">as43084n@pace.edu</a>)</td>
 
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Aashlesha_S.jpg" height="300" width="225"><br><br>(<a href="mailto:as90561n@pace.edu">as90561n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Aashlesha_S.jpg" height="300" width="225"><br>Aashlesha Shirole<br>(<a href="mailto:as90561n@pace.edu">as90561n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Sreeja_K.jpeg" height="300" width="225"><br> <br>(<a href="mailto:sk20404n@pace.edu">sk20404n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Sreeja_K.jpeg" height="300" width="225"><br>Sreeja Karukonda<br>(<a href="mailto:sk20404n@pace.edu">sk20404n@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Sujay_S.jpg" height="300" width="225"><br> <br>(<a href="mailto:ss36001n@pace.edu">ss36001n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Sujay_S.jpg" height="300" width="225"><br>Sujay Sail<br>(<a href="mailto:ss36001n@pace.edu">ss36001n@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Yash_J.jpg" height="300" width="225"><br> <br>(<a href="mailto:yj16719n@pace.edu">yj16719n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Yash_J.jpg" height="300" width="225"><br>Yash Jani<br>(<a href="mailto:yj16719n@pace.edu">yj16719n@pace.edu</a>)</td>
   </tr>
 </tbody>
 </table>
