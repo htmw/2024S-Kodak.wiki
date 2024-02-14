@@ -1,5 +1,5 @@
 # Welcome to the SmartHirePro wiki!
-
+![1-Photoroom png-Photoroom](https://github.com/sundaestroll/CS641S2024/assets/126955050/1e9e5196-28eb-448b-854a-74f94bb436b1)
 # Project Description
 The project aims to create a job recommendation system that provides the user with a targeted list of jobs based on the skills and experience in the user's resume. It will quantify the compatibility of the job and user by creating a scoring system based on the skills required for the job and the skills extracted from the user's resume. The project highlights the importance of which jobs the user should consider to apply rather than what they desire to apply for. It proposes a more realistic approach to applying or searching for jobs to reduce unsuccessful job applications. Users can monitor their skill gaps to enhance their future job search strategies.
 
