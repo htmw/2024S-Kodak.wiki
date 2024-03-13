@@ -67,12 +67,12 @@ The project is divided into three components: ML (Machine Learning), Application
 3. [Persona 3](https://github.com/htmw/2024S-Kodak/blob/main/documents/Personas/Persona%203.pdf)
 
 ## User Stories
-[User Stories PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/User%20Stories/User%20stories.pdf) | [User Stories Excel](https://github.com/htmw/2024S-Kodak/blob/main/documents/User%20Stories/User%20stories.xlsx)
+[User Stories PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/User%20Stories/User%20stories.pdf) | [User Stories Excel Download](https://github.com/htmw/2024S-Kodak/raw/main/documents/User%20Stories/User%20stories.xlsx)
 
 ## Acceptance Criteria 
 Acceptance Criteria PDF | [Acceptance Criteria Excel Download](https://github.com/htmw/2024S-Kodak/raw/main/documents/Acceptance%20Criteria/Acceptance%20criteria.xlsx)
 
 ## Test Cases
-Test Cases PDF | [Test Cases Excel](https://github.com/htmw/2024S-Kodak/blob/main/documents/Test%20Cases/Test%20cases.xlsx)
+Test Cases PDF | [Test Cases Excel Download](https://github.com/htmw/2024S-Kodak/raw/main/documents/Test%20Cases/Test%20cases.xlsx)
 
 
