@@ -77,6 +77,7 @@ The project is divided into three components: ML (Machine Learning), Application
 | [Download Team Working Agreement as Word Document](https://github.com/sundaestroll/CS641S2024/files/14284834/Team.Agreement.docx)
 
 ## Diagrams
+[Architecture Diagram ](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ArchitectureDiagram_SmartHirePro.png)
 
 ## Personas
 1. [Persona 1](https://github.com/htmw/2024S-Kodak/blob/main/documents/Personas/Persona%201.pdf)
