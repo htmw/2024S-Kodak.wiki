@@ -45,20 +45,34 @@ The project is divided into three components: ML (Machine Learning), Application
 
 # CS691- Spring 2024 Deliverables
 ## Presentations (Sprint Review)
+### Sprint 1
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/SMFUaaM_e04) | [Download Deliverable 1 for Presentation MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/1f1b1fe3-b938-405a-abd7-17a2afabd066) 
 > 1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/sundaestroll/CS641S2024/files/14284767/Deliverable.1.pdf)
 > 1b.[Download Deliverable 1 for Presentation Slides as ppt](https://github.com/sundaestroll/CS641S2024/files/14283962/Deliverable.1.1.pptx)
 
+### Sprint 2
+
 ## Sprint Burndown Charts and Completed Tasks
-[Sprint 1 Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
+### Sprint 1
+[Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
+
+### Sprint 2
+2.
+> 2a.
+> 2b.
+> 2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
 
 ## Retrospectives
-1.[ Watch Sprint 1 Retrospectives](https://youtu.be/Zb_7rwGBE2k)| [Download Sprint 1 Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
+### Sprint 1
+[ Watch Retrospectives](https://youtu.be/Zb_7rwGBE2k)| [Download Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
+
+### Sprint 2
+
 
 # Additional Project Artifacts
 
 ## Team Working Agreement
-[Team Working Agreement as PDF](https://github.com/sundaestroll/CS641S2024/files/14284842/Team.Agreement.pdf)
+[Download Team Working Agreement as PDF](https://github.com/sundaestroll/CS641S2024/files/14284842/Team.Agreement.pdf)
 | [Download Team Working Agreement as Word Document](https://github.com/sundaestroll/CS641S2024/files/14284834/Team.Agreement.docx)
 
 ## Personas
@@ -67,12 +81,12 @@ The project is divided into three components: ML (Machine Learning), Application
 3. [Persona 3](https://github.com/htmw/2024S-Kodak/blob/main/documents/Personas/Persona%203.pdf)
 
 ## User Stories
-[User Stories PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/User%20Stories/User%20stories.pdf) | [User Stories Excel Download](https://github.com/htmw/2024S-Kodak/raw/main/documents/User%20Stories/User%20stories.xlsx)
+[View User Stories in a PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/User%20Stories/User%20stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/User%20Stories/User%20stories.xlsx)
 
 ## Acceptance Criteria 
-Acceptance Criteria PDF | [Acceptance Criteria Excel Download](https://github.com/htmw/2024S-Kodak/raw/main/documents/Acceptance%20Criteria/Acceptance%20criteria.xlsx)
+Acceptance Criteria PDF | [Download Acceptance Criteria as Excel Workbook ](https://github.com/htmw/2024S-Kodak/raw/main/documents/Acceptance%20Criteria/Acceptance%20criteria.xlsx)
 
 ## Test Cases
-Test Cases PDF | [Test Cases Excel Download](https://github.com/htmw/2024S-Kodak/raw/main/documents/Test%20Cases/Test%20cases.xlsx)
+Test Cases PDF | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Test%20Cases/Test%20cases.xlsx)
 
 
