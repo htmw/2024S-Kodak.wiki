@@ -51,16 +51,17 @@ The project is divided into three components: ML (Machine Learning), Application
 > 1b.[Download Deliverable 1 for Presentation Slides as ppt](https://github.com/sundaestroll/CS641S2024/files/14283962/Deliverable.1.1.pptx)
 
 ### Sprint 2
+2.
+> 2a.
+> 2b.
+> 2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
 [Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
 
 ### Sprint 2
-2.
-> 2a.
-> 2b.
-> 2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
+[Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
 
 ## Retrospectives
 ### Sprint 1
