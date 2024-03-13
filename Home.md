@@ -55,9 +55,24 @@ The project is divided into three components: ML (Machine Learning), Application
 ## Retrospectives
 1.[ Watch Sprint 1 Retrospectives](https://youtu.be/Zb_7rwGBE2k)| [Download Sprint 1 Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
 
+# Additional Project Artifacts
+
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/sundaestroll/CS641S2024/files/14284842/Team.Agreement.pdf)
 | [Download Team Working Agreement as Word Document](https://github.com/sundaestroll/CS641S2024/files/14284834/Team.Agreement.docx)
 
+## Personas
+1. [Persona 1](https://github.com/htmw/2024S-Kodak/blob/main/documents/Personas/Persona%201.pdf)
+2. [Persona 2](https://github.com/htmw/2024S-Kodak/blob/main/documents/Personas/Persona%202.pdf)
+3. [Persona 3](https://github.com/htmw/2024S-Kodak/blob/main/documents/Personas/Persona%203.pdf)
+
+## User Stories
+[User Stories PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/User%20Stories/User%20stories.pdf) | [User Stories Excel](https://github.com/htmw/2024S-Kodak/blob/main/documents/User%20Stories/User%20stories.xlsx)
+
+## Acceptance Criteria 
+Acceptance Criteria PDF | [Acceptance Criteria Excel](https://github.com/htmw/2024S-Kodak/blob/main/documents/Acceptance%20Criteria/Acceptance%20criteria.xlsx)
+
+## Test Cases
+Test Cases PDF | [Test Cases Excel](https://github.com/htmw/2024S-Kodak/blob/main/documents/Test%20Cases/Test%20cases.xlsx)
 
 
