@@ -55,7 +55,7 @@ The project is divided into three components: ML (Machine Learning), Application
 > 2a. [View Deliverable 2 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
 > 2b. [Download Deliverable 2 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
 
-2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
+> 2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
