@@ -95,6 +95,6 @@ The project is divided into three components: ML (Machine Learning), Application
 Acceptance Criteria PDF | [Download Acceptance Criteria as Excel Workbook ](https://github.com/htmw/2024S-Kodak/raw/main/documents/Acceptance%20Criteria/Acceptance%20criteria.xlsx)
 
 ## Test Cases
-Test Cases PDF | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Test%20Cases/Test%20cases.xlsx)
+[View Test Cases as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Test%20Cases/Test%20cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Test%20Cases/Test%20cases.xlsx)
 
 
