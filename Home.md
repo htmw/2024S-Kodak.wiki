@@ -66,10 +66,10 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ## Retrospectives
 ### Sprint 1
-[ Watch Retrospectives](https://youtu.be/Zb_7rwGBE2k)| [Download Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
+[Watch Retrospectives](https://youtu.be/Zb_7rwGBE2k) | [Download Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
 
 ### Sprint 2
-
+ | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
 
 # Additional Project Artifacts
 
