@@ -78,6 +78,7 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ## Diagrams
 [Architecture Diagram ](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ArchitectureDiagram_SmartHirePro.png)
+
 [Sequence Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/SequenceDiagram_SmartHirePro.jpg)
 
 ## Personas
