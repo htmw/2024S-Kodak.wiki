@@ -60,7 +60,7 @@ The project is divided into three components: ML (Machine Learning), Application
 
 
 ### Sprint 3
-3. [Watch Deliverable 3 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 3 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=G1vsMcz2Dgw) | [Download Deliverable 3 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
 <br />3a. [View Deliverable 3 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
 <br />3b. [Download Deliverable 3 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
 <br />3c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
@@ -88,7 +88,7 @@ The project is divided into three components: ML (Machine Learning), Application
 [Watch Retrospective video](https://youtu.be/pZ4B7_Z-T5o) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
 
 ### Sprint 3
-[Watch Retrospective video](https://youtu.be/pZ4B7_Z-T5o) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
+[Watch Retrospective video](https://www.youtube.com/watch?v=Pm0bxa3ORak) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
 
 # Additional Project Artifacts
 
