@@ -52,16 +52,23 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ### Sprint 2
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 2 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
+  
   2a. [View Deliverable 2 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
+  
   2b. [Download Deliverable 2 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
+  
   2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
 
 ### Sprint 3
-2. [Watch Deliverable 3 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 3 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
-  2a. [View Deliverable 3 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
-  2b. [Download Deliverable 3 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
-  2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
-  2d. Sprint Source Code
+3. [Watch Deliverable 3 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 3 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
+  
+  3a. [View Deliverable 3 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
+  
+  3b. [Download Deliverable 3 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
+  
+  3c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
+  
+  3d. Sprint Source Code
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
