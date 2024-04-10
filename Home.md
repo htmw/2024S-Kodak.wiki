@@ -47,60 +47,60 @@ The project is divided into three components: ML (Machine Learning), Application
 ## Presentations (Sprint Review)
 ### Sprint 1
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/SMFUaaM_e04) | [Download Deliverable 1 for Presentation MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/1f1b1fe3-b938-405a-abd7-17a2afabd066) 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/sundaestroll/CS641S2024/files/14284767/Deliverable.1.pdf)
-<br />1b. [Download Deliverable 1 for Presentation Slides as ppt](https://github.com/sundaestroll/CS641S2024/files/14283962/Deliverable.1.1.pptx)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%201/ppt/Deliverable%201.pdf)
+<br />1b. [Download Deliverable 1 for Presentation Slides as ppt](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/ppt/Deliverable%201%20.pptx)
 
 
 ### Sprint 2
-2. [Watch Deliverable 2 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 2 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4) 
-<br />2a. [View Deliverable 2 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf) 
-<br />2b. [Download Deliverable 2 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/ppt/Deliverable%201%20.pptx)
-<br />2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
-<br />2d. Sprint Source Code
+2. [Watch Deliverable 2 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 2 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/videos/Deliverable%202%20Presentation.mp4) 
+<br />2a. [View Deliverable 2 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/ppt/Team%20Kodak%20-%20Deliverable%20%232.pdf) 
+<br />2b. [Download Deliverable 2 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/ppt/Team%20Kodak%20-%20Deliverable%20%232.pptx)
+<br />2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/videos/Live%20Demo.mp4)
+<br />2d. [Sprint Source Code](https://github.com/htmw/2024S-Kodak/tree/main/resume%20parser)
 
 
 ### Sprint 3
-3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=G1vsMcz2Dgw) | [Download Deliverable 3 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
-<br />3a. [View Deliverable 3 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
-<br />3b. [Download Deliverable 3 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
-<br />3c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
-<br />3d. Sprint Source Code
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=G1vsMcz2Dgw) | [Download Deliverable 3 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/Team%20Kodak%20Sprint%203%20ppt.mp4)
+<br />3a. [View Deliverable 3 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%203/ppt/CS691_TeamKodak_sprint3.pdf)
+<br />3b. [Download Deliverable 3 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/ppt/CS691_TeamKodak_sprint3.pptx)
+<br />3c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/TeamKodakSprint3LIVEDemo.mp4)
+<br />3d. [Source Code](https://github.com/htmw/2024S-Kodak/tree/main/Sprint%203)
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
 1. [Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
 
 ### Sprint 2
-1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
-1. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Velocity.pdf)
-1. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
+1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/charts/Burndown.png)
+1. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/charts/Team%20Velocity.pdf)
+1. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/charts/Completed%20vs%20Commitment%20Ratio.pdf)
 
 ### Sprint 3
-1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
-1. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Velocity.pdf)
-1. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
+1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%203/charts/burndown%20chart.png)
+1. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%203/charts/velocity%20chart.png)
+1. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%203/charts/completed%20vs%20committed.pdf)
 
 ## Retrospectives
 ### Sprint 1
-[Watch Retrospectives](https://youtu.be/Zb_7rwGBE2k) | [Download Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
+[Watch Retrospectives](https://youtu.be/Zb_7rwGBE2k) | [Download Retrospectives MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/videos/Restrospectives.mov)
 
 ### Sprint 2
-[Watch Retrospective video](https://youtu.be/pZ4B7_Z-T5o) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
+[Watch Retrospective video](https://youtu.be/pZ4B7_Z-T5o) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/videos/Sprint%202%20retrospectives.mp4)
 
 ### Sprint 3
-[Watch Retrospective video](https://www.youtube.com/watch?v=Pm0bxa3ORak) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
+[Watch Retrospective video](https://www.youtube.com/watch?v=Pm0bxa3ORak) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/Team%20Kodak%20Sprint%203%20retro.mp4)
 
 # Additional Project Artifacts
 
 ## Team Working Agreement
-[Download Team Working Agreement as PDF](https://github.com/sundaestroll/CS641S2024/files/14284842/Team.Agreement.pdf)
-| [Download Team Working Agreement as Word Document](https://github.com/sundaestroll/CS641S2024/files/14284834/Team.Agreement.docx)
+[Download Team Working Agreement as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%201/extras/Team%20Agreement.pdf)
+| [Download Team Working Agreement as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/extras/Team%20Agreement.docx)
 
 ## Diagrams
-1. [Architecture Diagram ](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ArchitectureDiagram_SmartHirePro.png)                   
+1. [Architecture Diagram ](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/architecture%20diagram.png)                   
 1. [Sequence Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/SequenceDiagram_SmartHirePro.jpg)                                     
-1. [Class Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ClassDiagram_SmartHirePro.png)                                      
-1. [ER Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ERDiagram_SmartHirePro.png)                                            
+1. [Class Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/Class%20diagram.png)                                      
+1. [ER Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ER%20diagram.png)                                            
 1. [Context Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ContextDiagram_SmartHirePro.png)                                        
 
 ## Personas
