@@ -47,11 +47,8 @@ The project is divided into three components: ML (Machine Learning), Application
 ## Presentations (Sprint Review)
 ### Sprint 1
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/SMFUaaM_e04) | [Download Deliverable 1 for Presentation MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/1f1b1fe3-b938-405a-abd7-17a2afabd066) 
-    
-    >1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/sundaestroll/CS641S2024/files/14284767/Deliverable.1.pdf)
-    
-    >1b.[Download Deliverable 1 for Presentation Slides as ppt](https://github.com/sundaestroll/CS641S2024/files/14283962/Deliverable.1.1.pptx)
-
+* 1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/sundaestroll/CS641S2024/files/14284767/Deliverable.1.pdf)
+* 1b.[Download Deliverable 1 for Presentation Slides as ppt](https://github.com/sundaestroll/CS641S2024/files/14283962/Deliverable.1.1.pptx)
 ### Sprint 2
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 2 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4) 
      
