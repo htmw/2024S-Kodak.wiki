@@ -40,7 +40,7 @@ The project is divided into three components: ML (Machine Learning), Application
 # Languages and Tools
 
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/documents/White%20Modern%20Minimalist%20Infographic%20Collection%20Presentation.png">
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/Technologies.png">
 </td>
 
 # CS691- Spring 2024 Deliverables
