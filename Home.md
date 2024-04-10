@@ -54,7 +54,12 @@ The project is divided into three components: ML (Machine Learning), Application
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 2 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
 > 2a. [View Deliverable 2 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
 > 2b. [Download Deliverable 2 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
+> 2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
 
+### Sprint 3
+2. [Watch Deliverable 2 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 2 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
+> 2a. [View Deliverable 2 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
+> 2b. [Download Deliverable 2 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
 > 2c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
 
 ## Sprint Burndown Charts and Completed Tasks
@@ -68,11 +73,21 @@ The project is divided into three components: ML (Machine Learning), Application
 
 [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
 
+### Sprint 3
+[Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
+
+[Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Velocity.pdf)
+
+[Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
+
 ## Retrospectives
 ### Sprint 1
 [Watch Retrospectives](https://youtu.be/Zb_7rwGBE2k) | [Download Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
 
 ### Sprint 2
+[Watch Retrospective video](https://youtu.be/pZ4B7_Z-T5o) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
+
+### Sprint 3
 [Watch Retrospective video](https://youtu.be/pZ4B7_Z-T5o) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Sprint%202%20retrospectives.mp4)
 
 # Additional Project Artifacts
