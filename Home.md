@@ -77,21 +77,21 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
-[Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
+    >1. [Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
 
 ### Sprint 2
-[Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
+    >1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
 
-[Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Velocity.pdf)
+    >2. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Velocity.pdf)
 
-[Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
+    >3. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
 
 ### Sprint 3
-[Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
+    >1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Burndown.png)
 
-[Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Velocity.pdf)
+    >2. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Velocity.pdf)
 
-[Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
+    >3. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Completed%20vs%20Commitment%20Ratio.pdf)
 
 ## Retrospectives
 ### Sprint 1
