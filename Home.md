@@ -61,14 +61,10 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ### Sprint 3
 3. [Watch Deliverable 3 Presentation Video](https://youtu.be/7JnJfbdWHzQ) | [Download Deliverable 3 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Deliverable%202%20Presentation.mp4)
-  
-    >3a. [View Deliverable 3 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
-  
-    >3b. [Download Deliverable 3 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
-  
-    >3c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
-  
-    >3d. Sprint Source Code
+<br />3a. [View Deliverable 3 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pdf)
+<br />3b. [Download Deliverable 3 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%202/Team%20Kodak%20-%20Deliverable%20%232.pptx)
+<br />3c. [Watch Live Demo](https://youtu.be/l9tx6Ql0OUA) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/Live%20Demo.mp4)
+<br />3d. Sprint Source Code
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
@@ -101,11 +97,11 @@ The project is divided into three components: ML (Machine Learning), Application
 | [Download Team Working Agreement as Word Document](https://github.com/sundaestroll/CS641S2024/files/14284834/Team.Agreement.docx)
 
 ## Diagrams
-[Architecture Diagram ](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ArchitectureDiagram_SmartHirePro.png)                   
-[Sequence Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/SequenceDiagram_SmartHirePro.jpg)                                     
-[Class Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ClassDiagram_SmartHirePro.png)                                      
-[ER Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ERDiagram_SmartHirePro.png)                                            
-[Context Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ContextDiagram_SmartHirePro.png)                                        
+1. [Architecture Diagram ](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ArchitectureDiagram_SmartHirePro.png)                   
+1. [Sequence Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/SequenceDiagram_SmartHirePro.jpg)                                     
+1. [Class Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ClassDiagram_SmartHirePro.png)                                      
+1. [ER Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ERDiagram_SmartHirePro.png)                                            
+1. [Context Diagram](https://github.com/htmw/2024S-Kodak/blob/main/documents/Concept%20Diagram/ContextDiagram_SmartHirePro.png)                                        
 
 ## Personas
 1. [Persona 1](https://github.com/htmw/2024S-Kodak/blob/main/documents/Personas/Persona%201.pdf)
