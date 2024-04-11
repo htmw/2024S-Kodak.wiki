@@ -91,6 +91,9 @@ The project is divided into three components: ML (Machine Learning), Application
 [Watch Retrospective video](https://www.youtube.com/watch?v=Pm0bxa3ORak) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/Team%20Kodak%20Sprint%203%20retro.mp4)
 
 # Additional Project Artifacts
+##Technical Paper
+[Download Technical Paper as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%201/extras/Team%20Agreement.pdf)
+| [Download Technical paper as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/extras/Team%20Agreement.docx)
 
 ## Team Working Agreement
 [Download Team Working Agreement as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%201/extras/Team%20Agreement.pdf)
