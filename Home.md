@@ -92,8 +92,8 @@ The project is divided into three components: ML (Machine Learning), Application
 
 # Additional Project Artifacts
 ##Technical Paper
-[Download Technical Paper as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%201/extras/Team%20Agreement.pdf)
-| [Download Technical paper as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/extras/Team%20Agreement.docx)
+[Download Technical Paper as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/TeamKodak%20IEEE%20Paper.pdf)
+| [Download Technical paper as Word Document](https://github.com/htmw/2024S-Kodak/blob/main/documents/TeamKodak%20IEEE%20Paper.docx)
 
 ## Team Working Agreement
 [Download Team Working Agreement as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%201/extras/Team%20Agreement.pdf)
