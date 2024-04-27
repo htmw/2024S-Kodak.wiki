@@ -9,7 +9,7 @@ The project aims to create a job recommendation system that provides the user wi
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Seungah_C.jpg" height="300" width="225"><br>Seungah Choi<br>(<a href="mailto:sc02316n@pace.edu">sc02316n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Seungah_C.jpg" height="300" width="225"><br>Seungah Choi<br>(<a href="mailto:sc02316n@pace.edu">sc02316n@pace.edu</a>)</td><br>(<a href="mailto:seungah0303@gmail.com">seungah0303@gmail.com</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Vamsi_U.jpg" height="300" width="225"><br>Yadu VamsiKrishna<br>(<a href="mailto:vu49059n@pace.edu">vu49059n@pace.edu</a>)</td>
     <td align="center" valign="center">
