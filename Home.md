@@ -100,6 +100,9 @@ The project is divided into three components: ML (Machine Learning), Application
 
 # Additional Project Artifacts
 
+## Sprint 4 planning ceremony
+[Watch Sprint planning ceremony video](https://www.youtube.com/watch?v=71ZcMiUrO8k&ab_channel=Seungah) | [Download Sprint planning ceremony video]()
+
 ## Team Working Agreement
 [Download Team Working Agreement as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%201/extras/Team%20Agreement.pdf)
 | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/extras/Team%20Agreement.docx)
