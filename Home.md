@@ -95,7 +95,7 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ### Sprint 4
 1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20burndown%20chart.png)
-1. [Team Velocity] (https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20velocity.png)
+1. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20velocity.png)
 1. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20committed%20and%20completed%20ratio.png)
 
 ## Retrospectives
