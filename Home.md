@@ -93,6 +93,11 @@ The project is divided into three components: ML (Machine Learning), Application
 1. [Team Velocity](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%203/charts/velocity%20chart.png)
 1. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%203/charts/completed%20vs%20committed.pdf)
 
+### Sprint 4
+1. [Burndown Chart](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20burndown%20chart.png)
+1. [Team Velocity] (https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20velocity.png)
+1. [Completed vs Commitment Ratio](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20committed%20and%20completed%20ratio.png)
+
 ## Retrospectives
 ### Sprint 1
 [Watch Retrospectives](https://youtu.be/Zb_7rwGBE2k) | [Download Retrospectives MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%201/videos/Restrospectives.mov)
