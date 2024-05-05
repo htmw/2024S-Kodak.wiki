@@ -72,6 +72,13 @@ The project is divided into three components: ML (Machine Learning), Application
 <br />3c. [Watch Live Demo](https://www.youtube.com/watch?v=DYETx023Fb0) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/TeamKodakSprint3LIVEDemo.mp4)
 <br />3d. [Sprint Source Code](https://github.com/htmw/2024S-Kodak/tree/main/Sprint%203)
 
+### Sprint 4
+3. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=G1vsMcz2Dgw) | [Download Deliverable 4 presentation video as MP4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/Team%20Kodak%20Sprint%203%20ppt.mp4)
+<br />3a. [View Deliverable 4 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%203/ppt/CS691_TeamKodak_sprint3.pdf)
+<br />3b. [Download Deliverable 4 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/ppt/CS691_TeamKodak_sprint3.pptx)
+<br />3c. [Watch Live Demo]( ) | [Download MP4 of Live Demo]( )
+<br />3d. [Sprint Source Code](https://github.com/htmw/2024S-Kodak/tree/main/Sprint%204)
+
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
 1. [Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
@@ -95,6 +102,9 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ### Sprint 3
 [Watch Retrospective video](https://www.youtube.com/watch?v=Pm0bxa3ORak) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/Team%20Kodak%20Sprint%203%20retro.mp4)
+
+### Sprint 4
+[Watch Retrospective video](https://youtu.be/f6mOEEY7SjA) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20Sprint4%20retrospective.mp4)
 
 # Additional Project Artifacts
 
