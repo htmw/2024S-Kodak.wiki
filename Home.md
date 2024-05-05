@@ -45,7 +45,7 @@ The project is divided into three components: ML (Machine Learning), Application
 
 # SmartHirePRO Final Artifacts
 ## Final MVP Demo
-[Watch Final MVP Demo Video]( ) | [Download Final MVP Demo Video]( ) 
+[Watch Final MVP Demo Video](https://youtu.be/rSk8zSpHZrk) | [Download Final MVP Demo Video]( ) 
 ## Application Manuals
 ### Installation Manual
 [View Installation Manual as PDF]( ) | [Download Installation Manual as Word Document]( ) 
