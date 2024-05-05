@@ -40,7 +40,7 @@ The project is divided into three components: ML (Machine Learning), Application
 # Languages and Tools
 
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/smartHirePro_tech.png">
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/techBetter.png">
 </td>
 
 # SmartHirePRO Final Artifacts
