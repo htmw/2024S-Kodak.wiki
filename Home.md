@@ -83,7 +83,7 @@ The project is divided into three components: ML (Machine Learning), Application
 ### Sprint 4
 3. [Watch Deliverable 4 Presentation Video](https://youtu.be/1_TSzp62w4M) | [Download Deliverable 4 presentation video as MP4](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/TeamKodak_Sprint4_Presentation.mp4)
 <br />3a. [View Deliverable 4 Presentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20.pdf)
-<br />3b. [Download Deliverable 4 Presentation slides](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20.pptx)
+<br />3b. [Download Deliverable 4 Presentation slides](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/Team%20Kodak%20-%20Sprint4%20.pptx)
 <br />3c. [Watch Live Demo](https://youtu.be/rSk8zSpHZrk) | [Download MP4 of Live Demo](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/TeamKodak_FinalLiveDemo.mp4)
 <br />3d. [Sprint Source Code](https://github.com/htmw/2024S-Kodak/tree/main/Sprint%204)
 
