@@ -144,7 +144,7 @@ The project is divided into three components: ML (Machine Learning), Application
 [View User Stories in a PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak-User%20Stories%20.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/Team%20Kodak-%20User%20Stories.xlsx)
 
 ## Acceptance Criteria 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team_kodak%20userStories_fromSprint4.pdf) | [Download Acceptance Criteria as Excel Workbook ](https://github.com/htmw/2024S-Kodak/raw/main/documents/Acceptance%20Criteria/Acceptance%20criteria.xlsx)
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team_kodak%20userStories_fromSprint4.pdf) | [Download Acceptance Criteria as Excel Workbook ](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/Team%20Kodak-Acceptance%20Criteria.xlsx)
 
 ## Test Cases
 [View Test Cases as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/TeamKodak_testCases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Test%20Cases/Test%20cases.xlsx)
