@@ -117,7 +117,7 @@ The project is divided into three components: ML (Machine Learning), Application
 [Watch Retrospective video](https://www.youtube.com/watch?v=Pm0bxa3ORak) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%203/video/Team%20Kodak%20Sprint%203%20retro.mp4)
 
 ### Sprint 4
-[Watch Retrospective video](https://youtu.be/f6mOEEY7SjA) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20Sprint4%20retrospective.mp4)
+[Watch Retrospective video](https://youtu.be/f6mOEEY7SjA) | [Download Retrospective video as mp4](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/Team%20Kodak%20Sprint4%20retrospective.mp4)
 
 # Additional Project Artifacts
 
