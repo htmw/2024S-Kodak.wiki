@@ -13,7 +13,7 @@ The project aims to create a job recommendation system that provides the user wi
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Vamsi_U.jpg" height="300" width="225"><br>Yadu VamsiKrishna<br>(<a href="mailto:vu49059n@pace.edu">vu49059n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Hrushikesh_J.jpg" height="300" width="225"><br>Hrushikesh Joshi<br>(<a href="mailto:hj85754n@pace.edu">hj85754n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Hrushikesh_J.jpg" height="300" width="225"><br>Hrushikesh Joshi<br>(<a href="mailto:hj85754n@pace.edu">hj85754n@pace.edu</a>)(<a href="mailto:hrushijoshi3@gmail.com">hrushijoshi3@gmail.com</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Kodak/blob/main/team/Ashish_S.jpg" height="300" width="225"><br>Ashish Sudam<br>(<a href="mailto:as43084n@pace.edu">as43084n@pace.edu</a>)</td>
 
@@ -52,8 +52,8 @@ The project is divided into three components: ML (Machine Learning), Application
 ### API Documentation
 [View API Documentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/API%20Documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/API%20Documentation.docx) 
 ### SmartHirePRO Technical Paper
-[Download Technical Paper as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/TeamKodak%20IEEE%20Paper.pdf)
-| [Download Technical paper as Word Document](https://github.com/htmw/2024S-Kodak/blob/main/documents/TeamKodak%20IEEE%20Paper.docx)
+[View Technical Paper as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/TeamKodak%20IEEE%20Paper.pdf)
+| [Download Technical paper as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/TeamKodak%20IEEE%20Paper.docx)
 
 
 
