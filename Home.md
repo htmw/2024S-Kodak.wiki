@@ -148,7 +148,7 @@ The project is divided into three components: ML (Machine Learning), Application
 
 ## Test Cases
 [View Sprint 2 Test Cases as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak-%20Sprint-2%20Test%20Cases.pdf) | [Download Sprint 2 Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/Team%20Kodak-%20Sprint-2%20Test%20Cases.xlsx)                                                           
-[View Sprint 3 Test Cases as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Test%20Cases.pdf) | [Download Sprint 3 Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Team%20Kodak-Test%20Cases.xlsx)     
+[View Sprint 3 Test Cases as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Test%20Cases%20Sprint3.pdf) | [Download Sprint 3 Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Team%20Kodak-Test%20Cases.xlsx)     
 [View Sprint 4 Test Cases as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/Team%20Kodak%20-%20Test%20Cases.pdf) | [Download Sprint 4 Test Cases as Excel Workbook](https://github.com/htmw/2024S-Kodak/raw/main/documents/Team%20Kodak-Test%20Cases.xlsx)              
 
 
