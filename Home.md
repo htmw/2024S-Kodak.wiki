@@ -48,7 +48,7 @@ The project is divided into three components: ML (Machine Learning), Application
 [Watch Final MVP Demo Video](https://youtu.be/rSk8zSpHZrk) | [Download Final MVP Demo Video](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/TeamKodak_FinalLiveDemo.mp4) 
 ## Application Manuals
 ### Installation Manual
-[View Installation Manual as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Deployment%20Manual%20for%20SmartHirePro.pdf) | [Download Installation Manual as Word Document](https://github.com/htmw/2024S-Kodak/blob/main/documents/Deployment%20Manual%20for%20SmartHirePro.docx) 
+[View Installation Manual as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Deployment%20Manual%20for%20SmartHirePro.pdf) | [Download Installation Manual as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Deployment%20Manual%20for%20SmartHirePro.docx) 
 ### API Documentation
 [View API Documentation as PDF](https://github.com/htmw/2024S-Kodak/blob/main/documents/Sprint%204/API%20Documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024S-Kodak/raw/main/documents/Sprint%204/API%20Documentation.docx) 
 ### SmartHirePRO Technical Paper
